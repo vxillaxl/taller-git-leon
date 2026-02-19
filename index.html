@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>El León - Rey de la Sabana</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+</head>
+<body class="light-mode">
+
+  <!-- ENCABEZADO -->
+  <header>
+    <div class="header-overlay"></div>
+    <div class="header-content">
+      <p class="subtitle">Reino Animal</p>
+      <h1>🦁 El León</h1>
+      <p class="scientific-name"><em>Panthera leo</em></p>
+      <button id="theme-toggle" onclick="toggleTheme()">🌙 Modo Oscuro</button>
+    </div>
+  </header>
+
+  <!-- IMAGEN DEL ANIMAL -->
+  <section class="section-img">
+    <div class="container">
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Lion_waiting_in_Namibia.jpg/1280px-Lion_waiting_in_Namibia.jpg"
+        alt="León macho adulto descansando en la sabana africana"
+        class="animal-img"
+      />
+      <p class="img-caption">León macho adulto en la sabana africana · <em>Panthera leo</em></p>
+    </div>
+  </section>
+
+  <!-- FICHA TÉCNICA -->
+  <section class="section-ficha">
+    <div class="container">
+      <h2>Ficha Técnica</h2>
+      <div class="ficha-grid">
+        <div class="ficha-item"><span class="label">Nombre Común</span><span class="value">León</span></div>
+        <div class="ficha-item"><span class="label">Nombre Científico</span><span class="value"><em>Panthera leo</em></span></div>
+        <div class="ficha-item"><span class="label">Clase</span><span class="value">Mamífero</span></div>
+        <div class="ficha-item"><span class="label">Vida Media</span><span class="value">10–14 años (salvaje)</span></div>
+        <div class="ficha-item"><span class="label">Tamaño</span><span class="value">1,7 a 2,5 metros</span></div>
+        <div class="ficha-item"><span class="label">Peso</span><span class="value">120 a 250 kg</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESCRIPCIÓN -->
+  <section class="section-desc">
+    <div class="container">
+      <h2>Descripción</h2>
+      <p>
+        El <strong>león</strong> es uno de los felinos más grandes del mundo y el único que vive en grupos
+        sociales llamados <em>manadas</em>. Conocido como el "Rey de la Sabana", habita principalmente en
+        las llanuras y sabanas del África subsahariana, aunque también existe una pequeña población en
+        el Bosque de Gir, en India. Su melena, exclusiva de los machos, es uno de los rasgos más
+        reconocibles del reino animal.
+      </p>
+    </div>
+  </section>
+
+  <!-- CARACTERÍSTICAS -->
+  <section class="section-caracteristicas">
+    <div class="container">
+      <h2>Características Principales</h2>
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card-icon">🌍</div>
+          <h3>Hábitat</h3>
+          <p>Sabanas, pastizales y zonas boscosas abiertas del África subsahariana e India (Bosque de Gir).</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🥩</div>
+          <h3>Alimentación</h3>
+          <p>Carnívoro. Caza ñus, cebras, búfalos y antílopes. Las hembras realizan la mayor parte de la caza.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🦁</div>
+          <h3>Comportamiento</h3>
+          <p>Animal social que vive en manadas de 10 a 30 individuos. Los machos defienden el territorio.</p>
+          <button class="btn-mas" onclick="mostrarMas('comportamiento')">+ Ver más</button>
+          <p class="extra-info" id="comportamiento" style="display:none;">
+            Los leones duermen entre 16 y 20 horas al día para conservar energía. Son más activos al amanecer y al anochecer. El rugido de un león puede escucharse hasta a 8 km de distancia.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🐾</div>
+          <h3>Reproducción</h3>
+          <p>Gestación de 110 días. Las leonas dan a luz entre 2 y 4 cachorros y los crían en grupo.</p>
+          <button class="btn-mas" onclick="mostrarMas('reproduccion')">+ Ver más</button>
+          <p class="extra-info" id="reproduccion" style="display:none;">
+            Los cachorros nacen con manchas que desaparecen con el crecimiento. Permanecen con la manada hasta los 2 años. Los machos jóvenes son expulsados para formar nuevas manadas.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-icon">⚠️</div>
+          <h3>Conservación</h3>
+          <p>Clasificado como <strong>Vulnerable</strong> por la UICN. Su población ha disminuido un 43% en los últimos 20 años.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🔊</div>
+          <h3>Comunicación</h3>
+          <p>Se comunican mediante rugidos, gruñidos, maullidos y expresiones faciales. El rugido es su seña más característica.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FUENTES -->
+  <section class="section-fuentes">
+    <div class="container">
+      <h2>Fuentes</h2>
+      <ul>
+        <li><a href="https://www.nationalgeographic.es/animales/leon" target="_blank">National Geographic – León</a></li>
+        <li><a href="https://www.iucnredlist.org/species/15951/115130419" target="_blank">UICN Red List – Panthera leo</a></li>
+        <li><a href="https://es.wikipedia.org/wiki/Panthera_leo" target="_blank">Wikipedia – Panthera leo</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <p>Taller Git & GitHub Pages · 2024</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
